@@ -1,7 +1,7 @@
 # 그룹 목록 가져오기
 
 ```
-    GET /group/list
+    GET /group/list/:userName
 ```
 
 
@@ -20,7 +20,7 @@
 | :------: | :----: | :---------------------------------------------------: | :------: |
 | userName | String | 앱을 사용하고 있는 (로그인 한) 유저 네임 ex. "김지현" |    O     |
 
-EX) localhost:3000/group/list/:userName
+EX) localhost:3000/group/list/김지현
 
 
 
@@ -28,11 +28,12 @@ EX) localhost:3000/group/list/:userName
 
 ## Response
 
-|  name   |  type   | description |
-| :-----: | :-----: | :---------: |
-| status  |   Int   |             |
-| success | Boolean |             |
-| message | String  |             |
+|  name   |             type             | description |
+| :-----: | :--------------------------: | :---------: |
+| status  |             Int              |             |
+| success |           Boolean            |             |
+| message |            String            |             |
+|  data   | 그룹 목록 list [{}, {} ... ] |             |
 
 ### 
 
