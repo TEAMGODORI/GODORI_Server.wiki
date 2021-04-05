@@ -1,4 +1,4 @@
-# 특정 날짜 인증게시물 가져오기
+# 가입 후 그룹탭 (그룹 이름 + 이번주운동잔여횟수 + 멤버들달성률)
 
 ```
     GET /group/member/:userName
@@ -28,23 +28,24 @@ EX) localhost:3000/group/member/김지현
 
 ## Response
 
-|  name   |                       type                       | description |
-| :-----: | :----------------------------------------------: | :---------: |
-| status  |                       Int                        |             |
-| success |                     Boolean                      |             |
-| message |                      String                      |             |
-|  data   | {group_id, group_name, group_cycle, member_list} |             |
+|  name   |                             type                             | description |
+| :-----: | :----------------------------------------------------------: | :---------: |
+| status  |                             Int                              |             |
+| success |                           Boolean                            |             |
+| message |                            String                            |             |
+|  data   | {group_id, group_name, left_count, group_cycle, member_list} |             |
 
 
 
 ## Data 설명
 
-|    name     |  type  |    description    |
-| :---------: | :----: | :---------------: |
-|  group_id   |  Int   |     그룹 주키     |
-| group_name  | String | 그룹 이름(방제목) |
-| group_cycle |  Int   |   그룹 운동주기   |
-| member_list |   []   | 그룹 멤버 리스트  |
+|    name     |  type  |         description         |
+| :---------: | :----: | :-------------------------: |
+|  group_id   |  Int   |          그룹 주키          |
+| group_name  | String |      그룹 이름(방제목)      |
+| left_count  |  Int   | 이번주 남은 운동횟수 (내것) |
+| group_cycle |  Int   |        그룹 운동주기        |
+| member_list |   []   |      그룹 멤버 리스트       |
 
 
 
@@ -60,8 +61,6 @@ EX) localhost:3000/group/member/김지현
 
 
 
-
-
 ### Sample
 
 
@@ -69,10 +68,11 @@ EX) localhost:3000/group/member/김지현
 {
     "status": 200,
     "success": true,
-    "message": "모든 멤버의 달성률 가져오기 성공",
+    "message": "가입 후 그룹탭 필요 정보들 불러오기 성공",
     "data": {
         "group_id": 7,
         "group_name": "필라테스",
+        "left_count": 3,
         "group_cycle": 3,
         "member_list": [
             {
