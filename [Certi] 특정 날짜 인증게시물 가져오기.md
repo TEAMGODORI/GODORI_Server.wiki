@@ -1,7 +1,7 @@
 # 특정 날짜 인증게시물 가져오기
 
 ```
-    GET /certi/?date
+    GET /certi/:userName?date
 ```
 
 
@@ -20,7 +20,7 @@
 | :--: | :----: | :------------------------: | :------: |
 | date | String | 보고자하는 날짜 YYYY-MM-DD |    O     |
 
-EX) localhost:3000/certi/?date=2021-04-03 (날짜가 YYYY-MM-DD 형식이어야함)
+EX) localhost:3000/certi/김지현?date=2021-04-03 (날짜가 YYYY-MM-DD 형식이어야함)
 
 
 
