@@ -103,7 +103,10 @@ EX) localhost:3000/group/member/김지현
 {
     "status": 200,
     "success": true,
-    "message": "가입된 그룹이 없습니다"
+    "message": "가입된 그룹이 없습니다",
+    "data": {
+        "group_id": 0
+    }
 }
 ```
 
