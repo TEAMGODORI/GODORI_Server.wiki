@@ -61,7 +61,7 @@ EX) localhost:3000/group/member/김지현
 
 
 
-### Sample
+### Sample (가입 된 그룹 이 있을 때)
 
 
 ```js
@@ -91,6 +91,19 @@ EX) localhost:3000/group/member/김지현
             }
         ]
     }
+}
+```
+
+
+
+### Sample (가입 된 그룹이 없을 때)
+
+
+```js
+{
+    "status": 200,
+    "success": true,
+    "message": "가입된 그룹이 없습니다"
 }
 ```
 
