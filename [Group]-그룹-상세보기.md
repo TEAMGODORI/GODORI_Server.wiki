@@ -49,6 +49,7 @@ EX) localhost:3000/group/detail/6
         "id": 6,
         "group_sport": "수영",
         "group_name": "필라테스 수영",
+        "intro_comment": "필라테스 하는 사람들 오세요 !",
         "ex_cycle": 3,
         "ex_intensity": "중",
         "created_at": "2021-03-28T07:58:09.000Z",
