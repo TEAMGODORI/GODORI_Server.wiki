@@ -33,7 +33,7 @@ EX) localhost:3000/group/member/김지현
 | status  |                             Int                              |             |
 | success |                           Boolean                            |             |
 | message |                            String                            |             |
-|  data   | {group_id, group_name, left_count, group_cycle, member_list} |             |
+|  data   | {group_id, group_name, left_count, group_cycle, today_member, not_today_member} |             |
 
 
 
@@ -45,11 +45,11 @@ EX) localhost:3000/group/member/김지현
 | group_name  | String |      그룹 이름(방제목)      |
 | left_count  |  Int   | 이번주 남은 운동횟수 (내것) |
 | group_cycle |  Int   |        그룹 운동주기        |
-| member_list |   []   |      그룹 멤버 리스트       |
+| today_member, not_today_member |   []   |      그룹 멤버 리스트       |
 
 
 
-## member_list 설명
+## today_member, not_today_member 설명
 
 |    name    |  type   |                 description                 |
 | :--------: | :-----: | :-----------------------------------------: |
@@ -57,7 +57,6 @@ EX) localhost:3000/group/member/김지현
 | user_name  | String  |                  멤버 이름                  |
 |  user_img  | String  |        멤버 프로필 사진 (없으면 "")         |
 | week_count |   Int   |          멤버가 이번주 운동한 횟수          |
-| today_done | boolean | 멤버가 오늘 운동인증을 했는지 안했는지 flag |
 
 
 
@@ -74,20 +73,38 @@ EX) localhost:3000/group/member/김지현
         "group_name": "필라테스",
         "left_count": 3,
         "group_cycle": 3,
-        "member_list": [
+        "today_member": [
             {
-                "week_count": 4,
+                "week_count": 8,
                 "user_id": 1,
                 "user_name": "김지현",
-                "user_img": "",
-                "today_done": false
+                "user_img": ""
             },
+            {
+                "week_count": 1,
+                "user_id": 4,
+                "user_name": "오송아",
+                "user_img": ""
+            }
+        ],
+        "not_today_member": [
             {
                 "week_count": 0,
                 "user_id": 2,
                 "user_name": "정혜인",
-                "user_img": "",
-                "today_done": false
+                "user_img": ""
+            },
+            {
+                "week_count": 0,
+                "user_id": 3,
+                "user_name": "박진희",
+                "user_img": ""
+            },
+            {
+                "week_count": 0,
+                "user_id": 5,
+                "user_name": "고도리",
+                "user_img": ""
             }
         ]
     }

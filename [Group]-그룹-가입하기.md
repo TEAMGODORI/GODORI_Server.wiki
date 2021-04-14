@@ -1,7 +1,7 @@
 # 그룹 가입하기
 
 ```
-    POST /group/join/:userName?groupId
+    POST /group/join/:userName?groupId 
 ```
 
 ex) localhost:3000/group/join/김지현?groupId=7
