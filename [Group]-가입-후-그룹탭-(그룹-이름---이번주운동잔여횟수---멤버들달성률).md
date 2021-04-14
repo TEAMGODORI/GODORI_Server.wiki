@@ -74,20 +74,38 @@ EX) localhost:3000/group/member/김지현
         "group_name": "필라테스",
         "left_count": 3,
         "group_cycle": 3,
-        "member_list": [
+        "today_member": [
             {
-                "week_count": 4,
+                "week_count": 8,
                 "user_id": 1,
                 "user_name": "김지현",
-                "user_img": "",
-                "today_done": false
+                "user_img": ""
             },
+            {
+                "week_count": 1,
+                "user_id": 4,
+                "user_name": "오송아",
+                "user_img": ""
+            }
+        ],
+        "not_today_member": [
             {
                 "week_count": 0,
                 "user_id": 2,
                 "user_name": "정혜인",
-                "user_img": "",
-                "today_done": false
+                "user_img": ""
+            },
+            {
+                "week_count": 0,
+                "user_id": 3,
+                "user_name": "박진희",
+                "user_img": ""
+            },
+            {
+                "week_count": 0,
+                "user_id": 5,
+                "user_name": "고도리",
+                "user_img": ""
             }
         ]
     }
