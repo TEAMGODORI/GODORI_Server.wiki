@@ -1,9 +1,9 @@
 # 인증게시물 업로드하기
 
 ```
-    POST /certi
+    POST /certi/:userName
 ```
-
+ex) http://15.164.186.213:3000/certi/김지현
 
 
 ## Request Header 
