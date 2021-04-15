@@ -53,7 +53,7 @@ EX) localhost:3000/after/group/detail/6
             "intro_comment": "필라테스 하는 사람들 오세요 !",
             "ex_cycle": 3,
             "ex_intensity": "중",
-            "created_at": "2021-03-28T07:58:31.000Z",
+            "created_at": "2021.03.28 ~",
             "recruit_num": 5,
             "recruited_num": 5,
             "group_maker": "김지현",
