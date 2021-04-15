@@ -52,7 +52,7 @@ EX) localhost:3000/group/detail/6
         "intro_comment": "필라테스 하는 사람들 오세요 !",
         "ex_cycle": 3,
         "ex_intensity": "중",
-        "created_at": "2021.03.28 ~",
+        "created_at": "2021.03.28~",
         "recruit_num": 5,
         "recruited_num": 2,
         "group_maker": "정혜인",
