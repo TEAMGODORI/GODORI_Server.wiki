@@ -1,7 +1,7 @@
 # 유저 취향 수정하기
 
 ```
-    PUT /mypage/:userName
+    PUT /user/:userName
 ```
 
 
