@@ -20,7 +20,7 @@
 | :------: | :----: | :----------------: | :------: |
 | userName | String | 취향 수정할 사용자 |    O     |
 
-EX) localhost:3000/mypage/김지현
+EX) localhost:3000/user/김지현
 
 
 
