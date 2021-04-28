@@ -47,15 +47,17 @@ EX) localhost:3000/certi/detail/김지현?certiId=33
     "success": true,
     "message": "인증 게시물 상세보기 성공",
     "data": {
-        "ex_time": "60분",
-        "ex_intensity": "중",
-        "ex_evalu": "시원하게 땀 흘렸어요 ",
-        "ex_comment": "그냥 그냥 그랬음 ",
+        "ex_time": "\"1시간 50분\"",
+        "ex_intensity": "\"쏘쏘\"",
+        "ex_evalu": "\"쏘쏘\"",
+        "ex_comment": "\"ㅛㅗ\"",
         "user_id": 1,
+        "is_liked": false,
+        "like_count": 0,
         "user_name": "김지현",
-        "user_image": null,
-        "sports": "헬스,런닝,수영",
-        "certi_images": "https://beme-bucket.s3.ap-northeast-2.amazonaws.com/images/origin/1617439629519.png"
+        "user_image": "",
+        "sports": "",
+        "certi_images": "https://beme-bucket.s3.ap-northeast-2.amazonaws.com/images/origin/1619164323881.png,https://beme-bucket.s3.ap-northeast-2.amazonaws.com/images/origin/1619261648660.png"
     }
 }
 ```
