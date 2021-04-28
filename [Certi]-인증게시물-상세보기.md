@@ -1,7 +1,7 @@
 # 그룹 상세보기
 
 ```
-    GET /certi/detail/:certiId
+    GET /certi/detail/:userName?certiId
 ```
 
 
@@ -19,8 +19,9 @@
 |  name   | type |                description                | required |
 | :-----: | :--: | :---------------------------------------: | :------: |
 | certiId | Int  | 인증게시물 상세보기를 할 게시물의 주키 id |    O     |
+| userName | Int  | 인증게시물을 보는 사용자 이름 |    O     |
 
-EX) localhost:3000/certi/detail/13
+EX) localhost:3000/certi/detail/김지현?certiId=33
 
 
 
