@@ -1,7 +1,7 @@
 # 그룹 검색하기
 
 ```
-    GET /group/?search
+    GET /group
 ```
 
 
@@ -18,9 +18,9 @@
 
 |  name  |  type  | description | required |
 | :----: | :----: | :---------: | :------: |
-| search | String | 검색 string |    O     |
+| search | String | 검색 string |    X     |
 
-EX) localhost:3000/group/?search=필라테스
+EX) localhost:3000/group
 
 
 
