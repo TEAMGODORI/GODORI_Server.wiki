@@ -46,17 +46,18 @@ EX) localhost:3000/group/detail/6
     "success": true,
     "message": "그룹 상세내용 불러오기 성공",
     "data": {
-        "id": 6,
-        "group_sport": "수영",
-        "group_name": "필라테스 수영",
-        "intro_comment": "필라테스 하는 사람들 오세요 !",
+        "id": 3,
+        "group_sport": "러닝",
+        "group_name": "2030 러닝크루",
+        "group_image": "https://beme-bucket.s3.ap-northeast-2.amazonaws.com/images/origin/1619939829808.png",
+        "intro_comment": "일주일에 3번 러닝인증해요!",
         "ex_cycle": 3,
-        "ex_intensity": "중",
-        "created_at": "2021.03.28~",
+        "ex_intensity": "상",
+        "created_at": "2021.05.02~",
         "recruit_num": 5,
-        "recruited_num": 2,
-        "group_maker": "정혜인",
-        "achive_rate": 54
+        "recruited_num": 5,
+        "group_maker": "테스트7",
+        "achive_rate": 0
     }
 }
 ```
