@@ -63,6 +63,7 @@
 {
     "status": 200,
     "success": true,
-    "message": "그룹 생성 성공"
+    "message": "그룹 생성 성공",
+    "data": "https://beme-bucket.s3.ap-northeast-2.amazonaws.com/images/origin/1619939829808.png"
 }
 ```
