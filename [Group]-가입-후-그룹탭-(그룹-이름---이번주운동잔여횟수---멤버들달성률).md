@@ -1,7 +1,7 @@
 # 가입 후 그룹탭 (그룹 이름 + 이번주운동잔여횟수 + 멤버들달성률)
 
 ```
-    GET /group/member/:userName
+    GET /group/member/:kakaoId
 ```
 
 
@@ -18,9 +18,9 @@
 
 |   name   |  type  |       description        | required |
 | :------: | :----: | :----------------------: | :------: |
-| userName | String | 로그인된 사용자 userName |    O     |
+| kakaoId | Int | 로그인된 사용자 kakaoId |    O     |
 
-EX) localhost:3000/group/member/김지현
+EX) localhost:3000/group/member/1234567890
 
 
 
