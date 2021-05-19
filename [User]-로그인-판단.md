@@ -44,6 +44,7 @@ EX) localhost:3000/user/1234567890
 {
     "status": 200,
     "success": true,
+    "message": "첫 로그인이 아닙니다",
     "data": 1234567890
 }
 ```
